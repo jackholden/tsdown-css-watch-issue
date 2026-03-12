@@ -1,0 +1,21 @@
+{
+  "engines": {
+    "node": ">=24.0.0",
+    "npm": ">=11.0.0"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "tsdown --watch"
+  },
+  "devDependencies": {
+    "@tsdown/css": "^0.21.2",
+    "@types/node": "^25.5.0",
+    "browserslist": "^4.28.1",
+    "lightningcss": "^1.32.0",
+    "tsdown": "^0.21.2",
+    "typescript": "~5.9.3"
+  },
+  "imports": {
+    "#*": "./src/*"
+  }
+}

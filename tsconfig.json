@@ -1,0 +1,9 @@
+{
+  "include": ["**/*"],
+  "compilerOptions": {
+    "strict": true,
+    "types": ["node"],
+    "target": "ES2023",
+    "moduleResolution": "bundler"
+  }
+}

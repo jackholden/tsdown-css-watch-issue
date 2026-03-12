@@ -1,0 +1,12 @@
+:host {
+    color: blue;
+}
+
+@custom-media --modern (color), (hover);
+
+@media (--modern) and (width > 600px) {
+    div {
+        color: orange;
+    }
+}
+
